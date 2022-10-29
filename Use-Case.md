@@ -1,5 +1,6 @@
 # Макет пользовательского интерфейса
-
+![](https://psv4.userapi.com/c534536/u134286677/docs/d31/5e445f52c33f/try2.png?extra=MKRlk1Kyc5PsBb-KyHTZEIp3f70Sx16bBirOMyyQh9i0lxbP2VPKFp6svIikPA2SNGvYyGMC55PpzRzdSm4SOPgjwcvEOABYHgrjmoCFTwkNdUz_59b-gQ6C1Q8TohLb73qK3Y6eONjSgGSuWGX9hy7X)
+![Макет интерфейса администратора](https://psv4.userapi.com/c240331/u134286677/docs/d37/f24dd1106934/try3.png?extra=uF0Gs0eYC8sXU-rAs9jXFWjRoM5ek3pYkNfURJqxp_zcFm3pLojmHeJAP9IBFt9rV7fpQxp2a9h17U9k7KllvDuHYdor0Gd3T-5XgTErlOcgz9Uy7KqY3-4jWjo8BWmh06YDs6kPxb5lxKsXXceBseHi)
 ***
 # Сценарии использования
 ## Сценарий использования "Просмотр действующей акции"
