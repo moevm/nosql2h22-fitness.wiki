@@ -1,6 +1,6 @@
 # Макет пользовательского интерфейса
-![](https://raw.githubusercontent.com/moevm/nosql2h22-fitness/main/user.png)
-![Макет интерфейса администратора](https://raw.githubusercontent.com/moevm/nosql2h22-fitness/main/admin.png)
+![](https://raw.githubusercontent.com/moevm/nosql2h22-fitness/main/layout/user.png)
+![Макет интерфейса администратора](https://raw.githubusercontent.com/moevm/nosql2h22-fitness/main/layout/admin.png)
 ***
 # Сценарии использования
 ## Сценарий использования "Просмотр действующей акции"
